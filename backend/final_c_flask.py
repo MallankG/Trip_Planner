@@ -26,13 +26,14 @@ CORS(app, supports_credentials=True)  # Enable CORS for all routes with credenti
 app.secret_key = 'your_secret_key_here'  # Replace with a secure secret key
 
 # ==== Step 1: API KEYS ====
-AMADEUS_API_KEY = "REMOVED_SECRET"
-AMADEUS_API_SECRET = "REMOVED_SECRET"
-GOOGLE_API_KEY = "REMOVED_SECRET"
-GROQ_API_KEY = 'REMOVED_SECRET'
-WEATHERAPI_KEY = "REMOVED_SECRET"
-AQI_TOKEN = "REMOVED_SECRET"
-UNSPLASH_ACCESS_KEY = "REMOVED_SECRET"
+
+AMADEUS_API_KEY = os.environ.get("AMADEUS_API_KEY")
+AMADEUS_API_SECRET = os.environ.get("AMADEUS_API_SECRET")
+GOOGLE_API_KEY = os.environ.get("GOOGLE_API_KEY")
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
+WEATHERAPI_KEY = os.environ.get("WEATHERAPI_KEY")
+AQI_TOKEN = os.environ.get("AQI_TOKEN")
+UNSPLASH_ACCESS_KEY = os.environ.get("UNSPLASH_ACCESS_KEY")
 
 # Initialize Groq client
 groq_client = Groq(api_key=GROQ_API_KEY)
