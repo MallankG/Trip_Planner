@@ -1,17 +1,13 @@
-from flask import Flask, render_template, request, jsonify, send_file, session
+from flask import Flask, render_template, request, jsonify, session
 from flask_cors import CORS
 from gtts import gTTS
-import speech_recognition as sr
 import os
 import time
-import pygame
 from groq import Groq
-from langchain.chains import ConversationChain
 from langchain.memory import ConversationBufferMemory
 from langchain.schema import AIMessage, HumanMessage, SystemMessage
 from langdetect import detect
 import requests
-import json
 from fpdf import FPDF
 from datetime import datetime, timedelta
 import tempfile
