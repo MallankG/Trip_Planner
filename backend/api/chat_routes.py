@@ -1,7 +1,5 @@
 from flask import Blueprint, request, jsonify, session
 from datetime import datetime, timedelta
-import os
-import tempfile
 
 from final_c_flask import generate_groq_response, generate_pdf
 
